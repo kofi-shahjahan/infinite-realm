@@ -1,3 +1,6 @@
+# Testing script used during development to verify Whisper and Gemini integration.
+# This is not part of the main application - see app.py for the Flask server.
+
 import whisper
 import sounddevice as sd
 import scipy.io.wavfile as wav
