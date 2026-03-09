@@ -1,0 +1,21 @@
+# Python
+engine/.venv/
+engine/__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Environment variables
+engine/.env
+
+# Generated static files
+engine/static/*.jpg
+engine/static/*.wav
+!engine/static/.gitkeep
+
+# Node
+dashboard/node_modules/
+dashboard/package-lock.json
+
+# Vite build output
+dashboard/dist/

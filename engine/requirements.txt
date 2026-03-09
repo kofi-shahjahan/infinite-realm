@@ -1,0 +1,9 @@
+flask
+flask-cors
+openai-whisper
+google-genai
+psycopg2-binary
+python-dotenv
+sounddevice
+scipy
+numpy
